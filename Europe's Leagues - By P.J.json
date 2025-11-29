@@ -1,0 +1,828 @@
+{
+  "version": "sm2026-europe-leagues-1.0",
+  "confederation": {
+    "id": "uefa",
+    "name": "UEFA",
+    "countries": [
+      {
+        "id": "cyprus",
+        "name": "Cyprus",
+        "iso": "CY",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "cy-first-division",
+            "name": "Cypriot First Division",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "cy-second-division",
+            "cups": ["cy-cup"]
+          },
+          {
+            "id": "cy-second-division",
+            "name": "Cypriot Second Division",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "cy-first-division",
+            "relegation_to": null,
+            "cups": ["cy-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "cy-cup", "name": "Cypriot Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "england",
+        "name": "England",
+        "iso": "EN",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "eng-premier-league",
+            "name": "Premier League",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "eng-championship",
+            "cups": ["eng-fa-cup", "eng-league-cup"]
+          },
+          {
+            "id": "eng-championship",
+            "name": "EFL Championship",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "eng-premier-league",
+            "relegation_to": "eng-league-one",
+            "cups": ["eng-fa-cup", "eng-league-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "eng-fa-cup", "name": "FA Cup", "type": "domestic-cup" },
+          { "id": "eng-league-cup", "name": "EFL Cup", "type": "league-cup" }
+        ]
+      },
+
+      {
+        "id": "spain",
+        "name": "Spain",
+        "iso": "ES",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "es-la-liga",
+            "name": "La Liga",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "es-segunda",
+            "cups": ["es-copa-del-rey"]
+          },
+          {
+            "id": "es-segunda",
+            "name": "Segunda División",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "es-la-liga",
+            "relegation_to": null,
+            "cups": ["es-copa-del-rey"]
+          }
+        ],
+        "cups": [
+          { "id": "es-copa-del-rey", "name": "Copa del Rey", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "italy",
+        "name": "Italy",
+        "iso": "IT",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "it-serie-a",
+            "name": "Serie A",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "it-serie-b",
+            "cups": ["it-coppa-italia", "it-supercoppa"]
+          },
+          {
+            "id": "it-serie-b",
+            "name": "Serie B",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "it-serie-a",
+            "relegation_to": null,
+            "cups": ["it-coppa-italia"]
+          }
+        ],
+        "cups": [
+          { "id": "it-coppa-italia", "name": "Coppa Italia", "type": "domestic-cup" },
+          { "id": "it-supercoppa", "name": "Supercoppa Italiana", "type": "super-cup" }
+        ]
+      },
+
+      {
+        "id": "germany",
+        "name": "Germany",
+        "iso": "DE",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "de-bundesliga",
+            "name": "Bundesliga",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "de-2-bundesliga",
+            "cups": ["de-dfb-pokal"]
+          },
+          {
+            "id": "de-2-bundesliga",
+            "name": "2. Bundesliga",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "de-bundesliga",
+            "relegation_to": null,
+            "cups": ["de-dfb-pokal"]
+          }
+        ],
+        "cups": [
+          { "id": "de-dfb-pokal", "name": "DFB-Pokal", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "france",
+        "name": "France",
+        "iso": "FR",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "fr-ligue-1",
+            "name": "Ligue 1",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "fr-ligue-2",
+            "cups": ["fr-coupe-de-france"]
+          },
+          {
+            "id": "fr-ligue-2",
+            "name": "Ligue 2",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "fr-ligue-1",
+            "relegation_to": null,
+            "cups": ["fr-coupe-de-france"]
+          }
+        ],
+        "cups": [
+          { "id": "fr-coupe-de-france", "name": "Coupe de France", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "netherlands",
+        "name": "Netherlands",
+        "iso": "NL",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "nl-eredivisie",
+            "name": "Eredivisie",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "nl-eerste-divisie",
+            "cups": ["nl-knvb-beker"]
+          },
+          {
+            "id": "nl-eerste-divisie",
+            "name": "Eerste Divisie",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "nl-eredivisie",
+            "relegation_to": null,
+            "cups": ["nl-knvb-beker"]
+          }
+        ],
+        "cups": [
+          { "id": "nl-knvb-beker", "name": "KNVB Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "portugal",
+        "name": "Portugal",
+        "iso": "PT",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "pt-primeira-liga",
+            "name": "Primeira Liga",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "pt-liga-portugal-2",
+            "cups": ["pt-taca-de-portugal", "pt-taca-da-liga"]
+          },
+          {
+            "id": "pt-liga-portugal-2",
+            "name": "Liga Portugal 2",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "pt-primeira-liga",
+            "relegation_to": null,
+            "cups": ["pt-taca-de-portugal"]
+          }
+        ],
+        "cups": [
+          { "id": "pt-taca-de-portugal", "name": "Taça de Portugal", "type": "domestic-cup" },
+          { "id": "pt-taca-da-liga", "name": "Taça da Liga", "type": "league-cup" }
+        ]
+      },
+
+      {
+        "id": "belgium",
+        "name": "Belgium",
+        "iso": "BE",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "be-pro-league",
+            "name": "Pro League",
+            "level": 1,
+            "format": "playoffs",
+            "promotion_to": null,
+            "relegation_to": "be-challenger-pro-league",
+            "cups": ["be-croky-cup"]
+          },
+          {
+            "id": "be-challenger-pro-league",
+            "name": "Challenger Pro League",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "be-pro-league",
+            "relegation_to": null,
+            "cups": ["be-croky-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "be-croky-cup", "name": "Belgian Cup (Croky Cup)", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "scotland",
+        "name": "Scotland",
+        "iso": "SCT",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "sct-premiership",
+            "name": "Scottish Premiership",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "sct-championship",
+            "cups": ["sct-scottish-cup", "sct-league-cup"]
+          },
+          {
+            "id": "sct-championship",
+            "name": "Scottish Championship",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "sct-premiership",
+            "relegation_to": null,
+            "cups": ["sct-scottish-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "sct-scottish-cup", "name": "Scottish Cup", "type": "domestic-cup" },
+          { "id": "sct-league-cup", "name": "Scottish League Cup", "type": "league-cup" }
+        ]
+      },
+
+      {
+        "id": "turkey",
+        "name": "Turkey",
+        "iso": "TR",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "tr-super-lig",
+            "name": "Süper Lig",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "tr-1-lig",
+            "cups": ["tr-turkiye-kupasi"]
+          },
+          {
+            "id": "tr-1-lig",
+            "name": "TFF 1. Lig",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "tr-super-lig",
+            "relegation_to": null,
+            "cups": ["tr-turkiye-kupasi"]
+          }
+        ],
+        "cups": [
+          { "id": "tr-turkiye-kupasi", "name": "Türkiye Kupası", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "greece",
+        "name": "Greece",
+        "iso": "GR",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "gr-super-league",
+            "name": "Super League Greece",
+            "level": 1,
+            "format": "playoffs",
+            "promotion_to": null,
+            "relegation_to": "gr-super-league-2",
+            "cups": ["gr-greek-cup"]
+          },
+          {
+            "id": "gr-super-league-2",
+            "name": "Super League 2",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "gr-super-league",
+            "relegation_to": null,
+            "cups": ["gr-greek-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "gr-greek-cup", "name": "Greek Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "switzerland",
+        "name": "Switzerland",
+        "iso": "CH",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "ch-super-league",
+            "name": "Swiss Super League",
+            "level": 1,
+            "format": "playoffs",
+            "promotion_to": null,
+            "relegation_to": "ch-challenge-league",
+            "cups": ["ch-swiss-cup"]
+          },
+          {
+            "id": "ch-challenge-league",
+            "name": "Swiss Challenge League",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "ch-super-league",
+            "relegation_to": null,
+            "cups": ["ch-swiss-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "ch-swiss-cup", "name": "Swiss Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "austria",
+        "name": "Austria",
+        "iso": "AT",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "at-bundesliga",
+            "name": "Austrian Bundesliga",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "at-2-liga",
+            "cups": ["at-ofb-cup"]
+          },
+          {
+            "id": "at-2-liga",
+            "name": "2. Liga",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "at-bundesliga",
+            "relegation_to": null,
+            "cups": ["at-ofb-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "at-ofb-cup", "name": "ÖFB-Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "denmark",
+        "name": "Denmark",
+        "iso": "DK",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "dk-superliga",
+            "name": "Danish Superliga",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "dk-1st-division",
+            "cups": ["dk-danish-cup"]
+          },
+          {
+            "id": "dk-1st-division",
+            "name": "Danish 1st Division",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "dk-superliga",
+            "relegation_to": null,
+            "cups": ["dk-danish-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "dk-danish-cup", "name": "DBU Pokalen (Danish Cup)", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "norway",
+        "name": "Norway",
+        "iso": "NO",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "no-eliteserien",
+            "name": "Eliteserien",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "no-obos-ligaen",
+            "cups": ["no-nm-cup"]
+          },
+          {
+            "id": "no-obos-ligaen",
+            "name": "OBOS-ligaen",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "no-eliteserien",
+            "relegation_to": null,
+            "cups": ["no-nm-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "no-nm-cup", "name": "Norwegian Cup (NM)", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "sweden",
+        "name": "Sweden",
+        "iso": "SE",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "se-allsvenskan",
+            "name": "Allsvenskan",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "se-superettan",
+            "cups": ["se-svenska-cupen"]
+          },
+          {
+            "id": "se-superettan",
+            "name": "Superettan",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "se-allsvenskan",
+            "relegation_to": null,
+            "cups": ["se-svenska-cupen"]
+          }
+        ],
+        "cups": [
+          { "id": "se-svenska-cupen", "name": "Svenska Cupen", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "poland",
+        "name": "Poland",
+        "iso": "PL",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "pl-ekstraklasa",
+            "name": "Ekstraklasa",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "pl-i-liga",
+            "cups": ["pl-puchar-polski"]
+          },
+          {
+            "id": "pl-i-liga",
+            "name": "I liga",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "pl-ekstraklasa",
+            "relegation_to": null,
+            "cups": ["pl-puchar-polski"]
+          }
+        ],
+        "cups": [
+          { "id": "pl-puchar-polski", "name": "Polish Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "czechia",
+        "name": "Czech Republic",
+        "iso": "CZ",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "cz-first-league",
+            "name": "Czech First League",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "cz-fnl",
+            "cups": ["cz-mol-cup"]
+          },
+          {
+            "id": "cz-fnl",
+            "name": "Czech National Football League (FNL)",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "cz-first-league",
+            "relegation_to": null,
+            "cups": ["cz-mol-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "cz-mol-cup", "name": "MOL Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "croatia",
+        "name": "Croatia",
+        "iso": "HR",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "hr-hnl",
+            "name": "SuperSport HNL",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "hr-prva-nl",
+            "cups": ["hr-hrvatski-kup"]
+          },
+          {
+            "id": "hr-prva-nl",
+            "name": "Prva NL",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "hr-hnl",
+            "relegation_to": null,
+            "cups": ["hr-hrvatski-kup"]
+          }
+        ],
+        "cups": [
+          { "id": "hr-hrvatski-kup", "name": "Croatian Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "serbia",
+        "name": "Serbia",
+        "iso": "RS",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "rs-superliga",
+            "name": "Serbian SuperLiga",
+            "level": 1,
+            "format": "playoffs",
+            "promotion_to": null,
+            "relegation_to": "rs-prva-liga",
+            "cups": ["rs-serbian-cup"]
+          },
+          {
+            "id": "rs-prva-liga",
+            "name": "Serbian First League",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "rs-superliga",
+            "relegation_to": null,
+            "cups": ["rs-serbian-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "rs-serbian-cup", "name": "Serbian Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "romania",
+        "name": "Romania",
+        "iso": "RO",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "ro-liga-1",
+            "name": "Liga I",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "ro-liga-2",
+            "cups": ["ro-cupa-romaniei"]
+          },
+          {
+            "id": "ro-liga-2",
+            "name": "Liga II",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "ro-liga-1",
+            "relegation_to": null,
+            "cups": ["ro-cupa-romaniei"]
+          }
+        ],
+        "cups": [
+          { "id": "ro-cupa-romaniei", "name": "Cupa României", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "hungary",
+        "name": "Hungary",
+        "iso": "HU",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "hu-nb1",
+            "name": "NB I",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "hu-nb2",
+            "cups": ["hu-magyar-kupa"]
+          },
+          {
+            "id": "hu-nb2",
+            "name": "NB II",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "hu-nb1",
+            "relegation_to": null,
+            "cups": ["hu-magyar-kupa"]
+          }
+        ],
+        "cups": [
+          { "id": "hu-magyar-kupa", "name": "Magyar Kupa", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "ukraine",
+        "name": "Ukraine",
+        "iso": "UA",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "ua-premier-league",
+            "name": "Ukrainian Premier League",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "ua-first-league",
+            "cups": ["ua-ukrainian-cup"]
+          },
+          {
+            "id": "ua-first-league",
+            "name": "Ukrainian First League",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "ua-premier-league",
+            "relegation_to": null,
+            "cups": ["ua-ukrainian-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "ua-ukrainian-cup", "name": "Ukrainian Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "bulgaria",
+        "name": "Bulgaria",
+        "iso": "BG",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "bg-first-league",
+            "name": "First Professional Football League",
+            "level": 1,
+            "format": "playoffs",
+            "promotion_to": null,
+            "relegation_to": "bg-second-league",
+            "cups": ["bg-bulgarian-cup"]
+          },
+          {
+            "id": "bg-second-league",
+            "name": "Second Professional Football League",
+            "level": 2,
+            "format": "playoffs",
+            "promotion_to": "bg-first-league",
+            "relegation_to": null,
+            "cups": ["bg-bulgarian-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "bg-bulgarian-cup", "name": "Bulgarian Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "slovakia",
+        "name": "Slovakia",
+        "iso": "SK",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "sk-fortuna-liga",
+            "name": "Fortuna Liga",
+            "level": 1,
+            "format": "split",
+            "promotion_to": null,
+            "relegation_to": "sk-2-liga",
+            "cups": ["sk-slovak-cup"]
+          },
+          {
+            "id": "sk-2-liga",
+            "name": "2. Liga",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "sk-fortuna-liga",
+            "relegation_to": null,
+            "cups": ["sk-slovak-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "sk-slovak-cup", "name": "Slovak Cup", "type": "domestic-cup" }
+        ]
+      },
+
+      {
+        "id": "slovenia",
+        "name": "Slovenia",
+        "iso": "SI",
+        "confederation": "UEFA",
+        "leagues": [
+          {
+            "id": "si-prva-liga",
+            "name": "PrvaLiga",
+            "level": 1,
+            "format": "standard",
+            "promotion_to": null,
+            "relegation_to": "si-druga-liga",
+            "cups": ["si-slovenian-cup"]
+          },
+          {
+            "id": "si-druga-liga",
+            "name": "2. SNL",
+            "level": 2,
+            "format": "standard",
+            "promotion_to": "si-prva-liga",
+            "relegation_to": null,
+            "cups": ["si-slovenian-cup"]
+          }
+        ],
+        "cups": [
+          { "id": "si-slovenian-cup", "name": "Slovenian Cup", "type": "domestic-cup" }
+        ]
+      }
+
+      /* Add remaining UEFA members similarly:
+         - Albania, Armenia, Azerbaijan, Belarus, Bosnia & Herzegovina,
+           Georgia, Iceland, Ireland, Israel, Kazakhstan, Kosovo,
+           Latvia, Lithuania, Luxembourg, Malta, Moldova, Montenegro,
+           North Macedonia, Northern Ireland, San Marino, Wales, Faroe Islands, Andorra, Liechtenstein (cup only) */
+    ]
+  }
+}
